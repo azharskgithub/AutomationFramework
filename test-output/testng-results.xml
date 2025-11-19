@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-18T22:43:31 IST" name="Default suite" finished-at="2025-11-18T22:44:35 IST" duration-ms="64499">
+    <groups>
+    </groups>
+    <test started-at="2025-11-18T22:43:31 IST" name="Default test" finished-at="2025-11-18T22:44:35 IST" duration-ms="64499">
+      <class name="testcases.basicsignuptest">
+        <test-method is-config="true" signature="openbrowser()[pri:0, instance:testcases.basicsignuptest@45752059]" started-at="2025-11-18T22:43:31 IST" name="openbrowser" finished-at="2025-11-18T22:44:03 IST" duration-ms="32302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openbrowser -->
+        <test-method signature="verifyusersignup()[pri:0, instance:testcases.basicsignuptest@45752059]" started-at="2025-11-18T22:44:03 IST" name="verifyusersignup" finished-at="2025-11-18T22:44:35 IST" duration-ms="32167" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyusersignup -->
+      </class> <!-- testcases.basicsignuptest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
