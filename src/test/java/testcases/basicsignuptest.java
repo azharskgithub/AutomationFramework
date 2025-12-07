@@ -17,7 +17,7 @@ public class basicsignuptest extends basetest {
 		signup.entersignupemail("abc@gmail.com");
 		signup.clicksignupbutton();
 		
-		
+		//Test Case 13: Verify Product quantity in Cart
 		
 		
 		

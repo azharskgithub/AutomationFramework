@@ -1,5 +1,6 @@
 package pages;
 
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -83,6 +84,17 @@ public class Signuppage {
 	
 	@FindBy(xpath ="//a[text()=' Signup / Login']")
 	WebElement loginpagelink;
+	
+	@FindBy(xpath = "//input[@data-qa= 'login-email']")
+	WebElement loginmail;
+	
+	@FindBy(xpath = "//input[@data-qa= 'login-password']")
+	WebElement loginpass;
+	
+	@FindBy(xpath = "//button[@data-qa= 'login-button']")
+	WebElement loginbutton;
+	
+	
 
 	// ---------- CONSTRUCTOR ----------
 
@@ -94,6 +106,21 @@ public class Signuppage {
 	//home---login page 
 	public void gotologinpage() {
 		loginpagelink.click();
+	}	
+	//login credentials
+	public void enterloginmail(String mail) {
+		loginmail.sendKeys(mail);
+	}
+	
+	public void enterloginpass(String pass) {
+		loginpass.sendKeys(pass);
+	}
+	
+	public void clickonloginbutton() {
+		loginbutton.click();
+		
+	String loggedUser = driver.findElement(By.xpath("//a[contains(text(),'Logged in as')]")).getText();
+	System.out.println(loggedUser);
 	}	
 	
 	
@@ -109,6 +136,8 @@ public class Signuppage {
 
 	public void clicksignupbutton() {
 		signupButton.click();
+		
+
 	}
 	
 	public void selectTitleMr() {
